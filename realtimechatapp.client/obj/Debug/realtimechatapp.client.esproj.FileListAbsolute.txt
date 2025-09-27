@@ -1,0 +1,1 @@
+C:\Users\jourd\Git\dotnet\RealtimeChatApp\realtimechatapp.client\obj\Debug\realtimechatapp.client.esproj.CoreCompileInputs.cache
